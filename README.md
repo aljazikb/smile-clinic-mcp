@@ -115,7 +115,7 @@ BETTER_AUTH_URL=http://localhost:3001
    - استخدم قاعدة Neon التي أنشأتها، وأضف `DATABASE_URL` في متغيرات البيئة.
    - أو من تبويب **Storage** في مشروعك على Vercel أضف **Neon**. سيضيف Vercel المتغير `DATABASE_URL` تلقائيًا. انسخ قيمته إلى `.env` وشغّل `npm run db:setup` على جهازك مرة واحدة لتجهيز هذه القاعدة.
 3. من **Settings → Environment Variables** أضف:
-   - `BETTER_AUTH_SECRET`: مفتاح جديد، ولا تستخدم مفتاح جهازك نفسه.
+   - `BETTER_AUTH_SECRET`: انسخ القيمة نفسها من ملف `.env`.
    - `BETTER_AUTH_URL`: رابط موقعك على Vercel، مثل `https://smile-clinic.vercel.app`.
 4. اعمل **Redeploy** حتى تُطبَّق المتغيرات.
 
